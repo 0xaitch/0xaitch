@@ -60,5 +60,3 @@ If you're building for the long term, let's talk.
 - 🛡️ **Web3 security** talk and 1:1 mentoring at a Polkadot x Agents Clan community meetup
 
 ---
-
-<p align="center"><sub> <a href="https://0xaitch.github.io/aitch">this</a> instead</sub></p>
