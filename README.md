@@ -61,4 +61,4 @@ If you're building for the long term, let's talk.
 
 ---
 
-<p align="center"><sub>p.s. pdf CVs are boring, so i built <a href="https://0xaitch.github.io/aitch">this</a> instead</sub></p>
+<p align="center"><sub> <a href="https://0xaitch.github.io/aitch">this</a> instead</sub></p>
